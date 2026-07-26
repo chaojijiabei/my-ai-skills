@@ -1,0 +1,4 @@
+interface:
+  display_name: "Share Skill Junctions"
+  short_description: "Share one skill across Codex, WorkBuddy, ZCode, and TRAE"
+  default_prompt: "Use $share-skill-junctions to safely share a skill across my compatible Windows AI agents."
